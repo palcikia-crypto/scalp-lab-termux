@@ -4565,8 +4565,8 @@
    "reason": "rotated out"
   }
  ],
- "updated": "2026-11-29T00:48:22Z",
- "runs": 240,
+ "updated": "2026-11-29T00:49:05Z",
+ "runs": 241,
  "tops": [
   {
    "key": "vol_burst_revert-ARBUSDT-15m",
@@ -4622,16 +4622,16 @@
    "symbol": "SUIUSDT",
    "tf": "15m",
    "params": {
-    "h": 60,
-    "pct": 0.01,
-    "vz": 3.99
+    "h": 30,
+    "pct": 0.0133,
+    "vz": 3.0
    },
    "fee_mode": "maker",
-   "oos_sharpe": 1.94,
-   "score": 1.94,
+   "oos_sharpe": 1.86,
+   "score": 1.86,
    "signal": 0.0,
-   "sig_last": "2026-11-28 05:30:00",
-   "sig_pct": 16.33
+   "sig_last": "2026-11-27 22:15:00",
+   "sig_pct": 8.43
   },
   {
    "key": "wick_vol-FILUSDT-5m",
@@ -4687,10 +4687,10 @@
  },
  "filter_stats": {
   "total": 1348,
-  "low_trades": 233,
+  "low_trades": 234,
   "low_folds": 0,
-  "low_pf": 1027,
-  "low_t": 82,
+  "low_pf": 1028,
+  "low_t": 80,
   "no_params": 0,
   "admitted": 6
  },
