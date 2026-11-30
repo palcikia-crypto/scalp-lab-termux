@@ -19,9 +19,9 @@ maker = вход лимитными ордерами (0.02%), taker = по ры�
 | 6 | wick_vol | OPUSDT | 15m | 1.65 | 1.07 | 1.5 | 275 | 0.8 | +0.132% | +4.04% | $+40 | 100% | maker |
 | 7 | wick_vol | APTUSDT | 15m | 1.58 | 1.05 | 1.5 | 783 | 2.1 | +0.148% | +4.53% | $+45 | 100% | maker |
 | 8 | ema_snap | NEARUSDT | 5m | 1.48 | 1.03 | 1.4 | 1293 | 3.5 | +0.155% | +4.74% | $+47 | 100% | maker |
-| 9 | vol_drift | PEPEUSDT | 15m | 1.29 | 1.04 | 1.2 | 356 | 1.0 | +0.143% | +4.38% | $+44 | 100% | taker |
-| 10 | streak_vol | SUIUSDT | 15m | 1.29 | 1.04 | 1.2 | 279 | 0.8 | +0.130% | +3.96% | $+40 | 100% | maker |
-| 11 | bb_regime | ARBUSDT | 5m | 1.27 | 1.02 | 1.2 | 1505 | 4.1 | +0.167% | +5.15% | $+51 | 100% | maker |
+| 9 | streak_vol | SUIUSDT | 15m | 1.29 | 1.04 | 1.2 | 279 | 0.8 | +0.130% | +3.96% | $+40 | 100% | maker |
+| 10 | bb_regime | ARBUSDT | 5m | 1.27 | 1.02 | 1.2 | 1505 | 4.1 | +0.167% | +5.15% | $+51 | 100% | maker |
+| 11 | vol_drift | PEPEUSDT | 15m | 1.26 | 1.05 | 1.2 | 420 | 1.2 | +0.120% | +3.67% | $+37 | 100% | taker |
 | 12 | vol_burst_revert | XRPUSDT | 5m | 1.17 | 1.02 | 1.1 | 1025 | 2.8 | +0.113% | +3.46% | $+35 | 26% | maker |
 | 13 | streak_vol | SOLUSDT | 15m | 1.16 | 1.05 | 1.1 | 374 | 1.0 | +0.079% | +2.40% | $+24 | 27% | maker |
 | 14 | vwap_reversion | LTCUSDT | 15m | 1.15 | 1.03 | 1.1 | 621 | 1.7 | +0.086% | +2.60% | $+26 | 36% | maker |
@@ -49,7 +49,7 @@ maker = вход лимитными ордерами (0.02%), taker = по ры�
 | streak_vol | 15m | 2 | 1.22 | 1.04 | 2 | maker |
 | vol_burst_revert | 15m | 1 | 2.49 | 1.06 | 1 | maker |
 | vol_burst_revert | 5m | 2 | 1.68 | 1.02 | 2 | maker |
-| vol_drift | 15m | 1 | 1.29 | 1.04 | 1 | taker |
+| vol_drift | 15m | 1 | 1.26 | 1.05 | 1 | taker |
 | vwap_reversion | 15m | 1 | 1.15 | 1.03 | 1 | maker |
 | vwap_reversion | 5m | 1 | 1.08 | 1.02 | 1 | maker |
 | wick_vol | 15m | 2 | 1.62 | 1.06 | 2 | maker |
