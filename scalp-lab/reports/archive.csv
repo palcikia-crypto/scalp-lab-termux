@@ -4,13 +4,13 @@ spike_bb,LINKUSDT,1m,2.824,1.2,1.84,50,31,0.32,180,,filtered
 crash_revert,XRPUSDT,15m,2.596,1.221,2.39,50,22,0.23,365,,filtered
 vol_burst_revert,ARBUSDT,15m,2.49,1.059,2.29,209,22,1.0,365,,passed
 crash_revert,ARBUSDT,1m,2.378,1.394,1.55,16,31,0.35,180,,filtered
-bb_maker,NEARUSDT,5m,2.367,1.028,2.25,3787,47,1.0,365,,passed
 crash_revert,SUIUSDT,1m,2.26,1.499,1.47,14,31,0.48,180,,filtered
 spike_revert,LTCUSDT,15m,2.249,1.126,2.07,130,22,0.27,365,,filtered
 spike_revert,XRPUSDT,15m,2.196,1.165,2.02,112,22,0.18,365,,filtered
 crash_revert,DOGEUSDT,5m,2.196,1.216,2.08,58,47,0.32,365,,filtered
 vol_burst_revert,ARBUSDT,5m,2.187,1.029,2.08,619,47,1.0,365,,passed
 spike_bb,FILUSDT,1m,2.119,1.125,1.38,86,31,0.45,180,,filtered
+bb_maker,NEARUSDT,5m,2.104,1.025,2.0,2581,47,1.0,365,,passed
 crash_revert,SOLUSDT,5m,2.042,1.252,1.94,39,47,0.3,365,,filtered
 spike_follow,SOLUSDT,1m,2.041,1.111,1.33,92,31,0.42,180,,filtered
 spike_revert,SUIUSDT,15m,1.932,1.168,1.78,69,22,1.0,365,,filtered
