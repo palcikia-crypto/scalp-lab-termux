@@ -13,7 +13,7 @@ vol_burst_revert,ARBUSDT,5m,2.187,1.029,2.08,619,47,1.0,365,,passed
 spike_bb,FILUSDT,1m,2.119,1.125,1.38,86,31,0.45,180,,filtered
 crash_revert,SOLUSDT,5m,2.042,1.252,1.94,39,47,0.3,365,,filtered
 spike_follow,SOLUSDT,1m,2.041,1.111,1.33,92,31,0.42,180,,filtered
-spike_revert,SUIUSDT,15m,1.932,1.168,1.78,69,22,1.0,365,,filtered
+spike_revert,SUIUSDT,15m,1.943,1.061,1.79,266,22,1.0,365,,passed
 spike_bb,BNBUSDT,5m,1.865,1.178,1.77,53,47,0.34,365,,filtered
 wick_vol,FILUSDT,5m,1.857,1.025,1.76,1120,47,1.0,365,,passed
 crash_revert,BTCUSDT,5m,1.811,1.454,1.72,8,47,0.57,365,,filtered
